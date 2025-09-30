@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glosario HTML</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Glosario HTML</h1>
+
+    <section>
+        <h2>&lt;!DOCTYPE html&gt;</h2>
+        <p>
+            Indica al navegador qué versión de HTML se está utilizando en el documento. Es esencial colocarlo al
+            inicio para asegurar la interpretación correcta del contenido.
+        </p>
+        <pre><code>&lt;!DOCTYPE html&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;html&gt;</h2>
+        <p>
+            Es el elemento raíz que contiene todo el contenido de la página web. Dentro de él se incluyen
+            las secciones <code>&lt;head&gt;</code> y <code>&lt;body&gt;</code>. No puede haber nada fuera
+            de esta etiqueta excepto <code>&lt;!DOCTYPE&gt;</code>.
+        </p>
+        <pre><code>&lt;html lang="es"&gt;
+  &lt;head&gt;&lt;/head&gt;
+  &lt;body&gt;&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;head&gt;</h2>
+        <p>
+            Contiene metadatos y configuraciones del documento como enlaces a hojas de estilo, scripts,
+            el título de la página y configuraciones de codificación. Esta sección no se muestra en la
+            parte visible de la web.
+        </p>
+        <pre><code>&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Ejemplo&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;body&gt;</h2>
+        <p>
+            Es la sección donde se coloca todo el contenido visible de la página: textos, imágenes,
+            enlaces, formularios y demás elementos interactivos que el usuario verá e interactuará con ellos.
+        </p>
+        <pre><code>&lt;body&gt;
+  &lt;h1&gt;Bienvenido&lt;/h1&gt;
+  &lt;p&gt;Esto es el cuerpo de la página&lt;/p&gt;
+&lt;/body&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;title&gt;</h2>
+        <p>
+            Define el título que aparece en la pestaña del navegador o cuando se guarda la página en
+            favoritos. Es muy importante para la accesibilidad y el SEO.
+        </p>
+        <pre><code>&lt;head&gt;
+  &lt;title&gt;Mi Página Web&lt;/title&gt;
+&lt;/head&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;p&gt;</h2>
+        <p>
+            Representa un párrafo de texto. Es un bloque semántico que organiza el contenido escrito
+            de forma estructurada y legible.
+        </p>
+        <pre><code>&lt;p&gt;Este es un párrafo de ejemplo&lt;/p&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;header&gt;</h2>
+        <p>
+            Define la cabecera de la página o de una sección. Puede contener logotipos, menús, títulos
+            o información introductoria relevante.
+        </p>
+        <pre><code>&lt;header&gt;
+  &lt;h1&gt;Mi Sitio Web&lt;/h1&gt;
+  &lt;nav&gt;Menú&lt;/nav&gt;
+&lt;/header&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;nav&gt;</h2>
+        <p>
+            Indica una sección de navegación en la página, normalmente usada para contener menús o enlaces
+            a otras partes del sitio o páginas externas.
+        </p>
+        <pre><code>&lt;nav&gt;
+  &lt;a href="#"&gt;Inicio&lt;/a&gt; |
+  &lt;a href="#"&gt;Contacto&lt;/a&gt;
+&lt;/nav&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;main&gt;</h2>
+        <p>
+            Representa el contenido principal del documento. Solo puede existir un &lt;main&gt; por página
+            y debe incluir la información más importante que diferencia a la página del resto.
+        </p>
+        <pre><code>&lt;main&gt;
+  &lt;h2&gt;Contenido Principal&lt;/h2&gt;
+  &lt;p&gt;Texto de la sección principal&lt;/p&gt;
+&lt;/main&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;aside&gt;</h2>
+        <p>
+            Se utiliza para contenido secundario o complementario que está relacionado con el contenido principal.
+            A menudo se emplea para barras laterales, anuncios o enlaces adicionales.
+        </p>
+        <pre><code>&lt;aside&gt;
+  &lt;h3&gt;Noticias Relacionadas&lt;/h3&gt;
+  &lt;p&gt;Este es un contenido adicional&lt;/p&gt;
+&lt;/aside&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;footer&gt;</h2>
+        <p>
+            Define el pie de página de un documento o sección. Usualmente contiene información de contacto,
+            derechos de autor, enlaces a políticas o redes sociales.
+        </p>
+        <pre><code>&lt;footer&gt;
+  &lt;p&gt;&amp;copy; 2025 Mi Sitio Web&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;h1&gt;...&lt;h6&gt;</h2>
+        <p>
+            Representan encabezados jerárquicos, desde el más importante (&lt;h1&gt;) hasta el de menor
+            relevancia (&lt;h6&gt;). Se utilizan para estructurar el contenido y mejorar la accesibilidad y SEO.
+        </p>
+        <pre><code>&lt;h1&gt;Título Principal&lt;/h1&gt;
+&lt;h2&gt;Subtítulo&lt;/h2&gt;
+&lt;h3&gt;Encabezado Menor&lt;/h3&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;span&gt;</h2>
+        <p>
+            Es un contenedor en línea usado para aplicar estilos o agrupar texto dentro de un párrafo
+            sin interrumpir el flujo del contenido.
+        </p>
+        <pre><code>&lt;p&gt;Texto normal &lt;span style="color:red;"&gt;texto resaltado&lt;/span&gt;&lt;/p&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;a&gt;</h2>
+        <p>
+            Define un hipervínculo que enlaza a otra página o recurso. Es uno de los elementos más importantes
+            para la navegación web.
+        </p>
+        <pre><code>&lt;a href="https://www.google.com"&gt;Ir a Google&lt;/a&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;ol&gt;, &lt;ul&gt;, &lt;li&gt;</h2>
+        <p>
+            <code>&lt;ol&gt;</code> crea listas ordenadas numeradas, <code>&lt;ul&gt;</code> listas desordenadas
+            con viñetas, y <code>&lt;li&gt;</code> define cada elemento de la lista.
+        </p>
+        <pre><code>&lt;ol&gt;
+  &lt;li&gt;Primero&lt;/li&gt;
+  &lt;li&gt;Segundo&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;Elemento A&lt;/li&gt;
+  &lt;li&gt;Elemento B&lt;/li&gt;
+&lt;/ul&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt;</h2>
+        <p>
+            Se utilizan para listas de definiciones. <code>&lt;dl&gt;</code> contiene la lista,
+            <code>&lt;dt&gt;</code> define un término, y <code>&lt;dd&gt;</code> su descripción.
+        </p>
+        <pre><code>&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Lenguaje de marcado para la web&lt;/dd&gt;
+&lt;/dl&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;table&gt; y elementos relacionados</h2>
+        <p>
+            Las tablas permiten organizar datos en filas y columnas. Incluyen &lt;tr&gt; para filas,
+            &lt;td&gt; para celdas de datos, &lt;th&gt; para celdas de encabezado, y secciones
+            &lt;thead&gt;, &lt;tbody&gt; y &lt;tfoot&gt; para estructuración avanzada.
+        </p>
+        <pre><code>&lt;table border="1"&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Nombre&lt;/th&gt;&lt;th&gt;Edad&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;img&gt;</h2>
+        <p>
+            Inserta una imagen en la página. Requiere el atributo obligatorio <code>src</code> para indicar
+            la ruta de la imagen, y el atributo <code>alt</code> para texto alternativo en caso de que no se cargue.
+        </p>
+        <pre><code>&lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;audio&gt;, &lt;video&gt;, &lt;source&gt;</h2>
+        <p>
+            Permiten reproducir contenido multimedia. &lt;audio&gt; para sonido, &lt;video&gt; para video,
+            y &lt;source&gt; define los archivos disponibles en diferentes formatos.
+        </p>
+        <pre><code>&lt;audio controls&gt;
+  &lt;source src="audio.mp3" type="audio/mpeg"&gt;
+&lt;/audio&gt;
+
+&lt;video controls&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+&lt;/video&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;iframe&gt;</h2>
+        <p>
+            Inserta otra página web dentro de la actual. Es común para mapas, videos embebidos o widgets.
+        </p>
+        <pre><code>&lt;iframe src="https://www.example.com" width="400" height="300"&gt;&lt;/iframe&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;object&gt;</h2>
+        <p>
+            Inserta recursos externos, como documentos PDF o aplicaciones. Es más versátil pero menos usado
+            que &lt;iframe&gt; en la actualidad.
+        </p>
+        <pre><code>&lt;object data="documento.pdf" type="application/pdf" width="600" height="400"&gt;&lt;/object&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;form&gt;</h2>
+        <p>
+            Crea un formulario para recopilar datos de los usuarios. Suele usarse junto a campos de entrada,
+            etiquetas y botones de envío.
+        </p>
+        <pre><code>&lt;form action="/enviar" method="post"&gt;
+  &lt;input type="text" name="nombre"&gt;
+  &lt;button type="submit"&gt;Enviar&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;input&gt;</h2>
+        <p>
+            Define un campo de entrada. Su comportamiento cambia según el valor del atributo <code>type</code>
+            (texto, correo, contraseña, checkbox, radio, etc.).
+        </p>
+        <pre><code>&lt;input type="text" placeholder="Escribe tu nombre"&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;select&gt; y &lt;option&gt;</h2>
+        <p>
+            &lt;select&gt; crea una lista desplegable, mientras que &lt;option&gt; define cada una de las opciones
+            disponibles para el usuario.
+        </p>
+        <pre><code>&lt;select&gt;
+  &lt;option value="1"&gt;Opción 1&lt;/option&gt;
+  &lt;option value="2"&gt;Opción 2&lt;/option&gt;
+&lt;/select&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;textarea&gt;</h2>
+        <p>
+            Crea un área de texto multilínea, ideal para comentarios o mensajes largos. A diferencia de &lt;input&gt;,
+            no tiene límite de líneas predeterminado.
+        </p>
+        <pre><code>&lt;textarea rows="4" cols="30"&gt;Escribe aquí...&lt;/textarea&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>&lt;label&gt;</h2>
+        <p>
+            Se utiliza para asociar un texto estático y descriptivo a un campo de formulario. Mejora la accesibilidad
+            porque permite que los usuarios comprendan claramente la función de cada campo.
+        </p>
+        <pre><code>&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+&lt;input type="text" id="nombre" name="nombre"&gt;</code></pre>
+    </section>
+
+</body>
+</html>
